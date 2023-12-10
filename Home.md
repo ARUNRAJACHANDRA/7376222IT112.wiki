@@ -6,3 +6,8 @@ One Credit Course on 22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT:
 3.And then we install the nodejs.
 
 <img width="353" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/707492d3-3368-4e9e-9c84-b6ce63989252">
+
+4.The code has been runed VS code and after that we going to terminal and we are giving ls,cd and then we are exculting node.index.
+Now we have done a nodejs program "Hello World"
+![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/4ba64919-7eea-4346-83ce-7c885ff26441)
+For seeing the program we will use the localhost:3100
