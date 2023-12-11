@@ -27,3 +27,4 @@ For seeing the program I use the localhost:3100
 11.I had installthe nodejs-express-mongodb.
 <img width="443" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/17e8d756-89d6-4467-9df9-b1f8f8c53b94">
 12.Then I create the dricteroy server.js.
+<img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/8bd6a9f9-4138-4777-bc45-53c71ccb0ec2">
