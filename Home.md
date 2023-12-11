@@ -20,3 +20,5 @@ For seeing the program we will use the localhost:3100
 <img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/ff61084a-47e8-477c-a8fc-e71fa0d99c62">
 8. We have install mongodb compass.So next we are going to work on it.
 ![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/f1c6d595-21aa-4242-937d-b82cef0cf674)
+9. Written the first program in mongo db.
+<img width="1117" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/9c06e3b7-e1b3-4637-b4cd-35a1b4638716">
