@@ -28,4 +28,7 @@ For seeing the program I use the localhost:3100
 <img width="443" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/17e8d756-89d6-4467-9df9-b1f8f8c53b94">
 12.Now I had applied the program in the visual studio and then the output will be printed in the localhost:8080.
 <img width="1120" alt="Screenshot 2023-12-11 121228" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/e9b959fa-2991-42fb-ace6-80191c650ffd">
-13.And then I have built some dict
+13.And then I have built some dirctory.
+14.Now I had built the diectory name called tutorial.route.js
+![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/41a94baf-1af0-48cb-91b1-14cecc4f67f3)
+
