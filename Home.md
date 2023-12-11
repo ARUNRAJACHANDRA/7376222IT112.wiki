@@ -28,3 +28,5 @@ For seeing the program I use the localhost:3100
 <img width="443" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/17e8d756-89d6-4467-9df9-b1f8f8c53b94">
 12.Then I create the dricteroy server.js.
 <img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/8bd6a9f9-4138-4777-bc45-53c71ccb0ec2">
+13.Now I had applied the program in the visual studio and then the output will be printed in the localhost:8080.
+<img width="1120" alt="Screenshot 2023-12-11 121228" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/e9b959fa-2991-42fb-ace6-80191c650ffd">
