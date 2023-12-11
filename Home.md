@@ -24,3 +24,6 @@ For seeing the program I use the localhost:3100
 <img width="1117" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/9c06e3b7-e1b3-4637-b4cd-35a1b4638716">
 10.I had installed postmen application.
 <img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/542ca243-9965-40dd-82a8-a26177f96f46">
+11.I had installthe nodejs-express-mongodb.
+<img width="443" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/17e8d756-89d6-4467-9df9-b1f8f8c53b94">
+12.Then I create the dricteroy server.js.
