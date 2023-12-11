@@ -7,10 +7,10 @@ One Credit Course on 22CT0XA - MEAN STACK FOR DYNAMIC WEB APP DEVELOPMENT:
 
 <img width="353" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/707492d3-3368-4e9e-9c84-b6ce63989252">
 
-4.The code has been runed VS code and after that we going to terminal and we are giving ls,cd and then we are exculting node.index.
+4.The code has been runed VS code and after that I going to terminal and we are giving ls,cd and then we are exculting node.index.
 Now we have done a nodejs program "Hello World"
 ![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/4ba64919-7eea-4346-83ce-7c885ff26441)
-For seeing the program we will use the localhost:3100
+For seeing the program I use the localhost:3100
 5. Angular 
 <img width="1115" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/b4e440a5-9bc7-4b55-85b5-74b3927a824e">
 <img width="1120" alt="Screenshot 2023-12-10 150658" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/dea9703f-eba3-4460-9506-f28fa6562ddd">
@@ -18,7 +18,9 @@ For seeing the program we will use the localhost:3100
 <img width="918" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/0260b30c-f5d5-481c-b391-7599996418b0">
 7. Express:
 <img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/ff61084a-47e8-477c-a8fc-e71fa0d99c62">
-8. We have install mongodb compass.So next we are going to work on it.
+8. I have install mongodb compass.So next we are going to work on it.
 ![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/f1c6d595-21aa-4242-937d-b82cef0cf674)
 9. Written the first program in mongo db.
 <img width="1117" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/9c06e3b7-e1b3-4637-b4cd-35a1b4638716">
+10.I had installed postmen application.
+<img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/542ca243-9965-40dd-82a8-a26177f96f46">
