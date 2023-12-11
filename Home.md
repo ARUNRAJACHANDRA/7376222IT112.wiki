@@ -14,8 +14,9 @@ For seeing the program we will use the localhost:3100
 5. Angular 
 <img width="1115" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/b4e440a5-9bc7-4b55-85b5-74b3927a824e">
 <img width="1120" alt="Screenshot 2023-12-10 150658" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/dea9703f-eba3-4460-9506-f28fa6562ddd">
+6.Installed github
 <img width="918" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/0260b30c-f5d5-481c-b391-7599996418b0">
-6. Express:
+7. Express:
 <img width="1120" alt="image" src="https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/ff61084a-47e8-477c-a8fc-e71fa0d99c62">
-7. We have install mongodb compass.So next we are going to work on it.
+8. We have install mongodb compass.So next we are going to work on it.
 ![image](https://github.com/ARUNRAJACHANDRA/7376222IT112/assets/153416298/f1c6d595-21aa-4242-937d-b82cef0cf674)
